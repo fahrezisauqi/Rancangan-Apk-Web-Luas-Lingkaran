@@ -1,0 +1,12 @@
+{
+  "name": "rumah-lingkaran-snifox",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website edukasi lingkaran dengan asisten belajar Snifox terhubung ke SnifoxAI Gateway",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

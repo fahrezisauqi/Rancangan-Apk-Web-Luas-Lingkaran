@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Rumah Lingkaran: belajar lingkaran dari benda-benda di rumah bersama asisten AI Snifox.">
+<title>Rumah Lingkaran — Snifox AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+<i class="cloud c1"></i><i class="cloud c2"></i><i class="cloud c3"></i>
+<svg class="plan" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+<rect x="60" y="50" width="240" height="200" fill="#ff5d8f33"/><rect x="300" y="50" width="440" height="200" fill="#ffd16655"/><rect x="60" y="250" width="240" height="200" fill="#3a86ff33"/><rect x="300" y="250" width="220" height="200" fill="#06d6a033"/><rect x="520" y="250" width="220" height="200" fill="#fb560733"/>
+<g class="walls" fill="none" stroke="#1d2b53" stroke-width="5" stroke-linecap="round"><rect x="60" y="50" width="680" height="400" pathLength="1"/><path d="M300 50V250" pathLength="1"/><path d="M60 250H740" pathLength="1"/><path d="M520 250V450" pathLength="1"/><path d="M300 250V450" pathLength="1"/></g>
+<g fill="none" stroke="#1d2b53" stroke-width="3">
+<circle cx="520" cy="150" r="55" fill="#fff9"/><line class="spin" style="transform-origin:520px 150px" x1="520" y1="150" x2="575" y2="150" stroke="#e63946" stroke-width="4"/>
+<circle class="pulse" style="transform-origin:180px 150px" cx="180" cy="150" r="60" stroke="#ff5d8f" stroke-dasharray="9 9" stroke-width="4"/>
+<circle cx="180" cy="350" r="48" fill="#fff"/><line class="spin" style="transform-origin:180px 350px;animation-duration:60s" x1="180" y1="350" x2="180" y2="318"/><line class="spin" style="transform-origin:180px 350px;animation-duration:5s" x1="180" y1="350" x2="180" y2="308" stroke="#3a86ff"/>
+<g class="spin" style="transform-origin:410px 350px;animation-duration:18s"><circle cx="410" cy="350" r="42" fill="#fff9"/><path d="M410 350L452 350A42 42 0 0 0 440 320Z" fill="#06d6a0"/></g>
+<g class="spin" style="transform-origin:630px 350px;animation-duration:7s"><circle cx="630" cy="350" r="50" stroke-width="8"/><path d="M580 350H680M630 300V400M595 315L665 385M665 315L595 385"/></g>
+</g>
+<g font-family="sans-serif" font-weight="800" font-size="16" fill="#1d2b53" opacity=".75"><text x="75" y="80">Ruang Tamu</text><text x="315" y="80">Ruang Makan</text><text x="75" y="280">Ruang Belajar</text><text x="315" y="280">Dapur</text><text x="535" y="280">Garasi</text><text x="470" y="225">K = 2πr</text><text x="152" y="225">r</text><text x="150" y="425">12 jam</text><text x="372" y="418">juring 90°</text><text x="590" y="425">roda</text></g>
+</svg>
+<i class="sym s1">π</i><i class="sym s2">r</i><i class="sym s3">d</i><i class="sym s4">2πr</i><i class="sym s5">360°</i><i class="sym s6">πr²</i>
+<i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i>
+<div class="floor"><i class="ball"></i></div>
+</div>
+<div id="app"></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
